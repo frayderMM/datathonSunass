@@ -10,7 +10,11 @@
       "Bash(python _gen3.py)",
       "Bash(python _gen4.py)",
       "Read(//c/Users/mezam/Downloads/**)",
-      "Bash(python _gen_reg.py)"
+      "Bash(python _gen_reg.py)",
+      "PowerShell(python -c \"import nbformat; print\\('nbformat ok'\\)\" 2>&1)",
+      "PowerShell(python -c \"import papermill; print\\('papermill ok'\\)\" 2>&1)",
+      "PowerShell(python -c \"import jupyter_client; print\\('jupyter_client ok'\\)\" 2>&1)",
+      "PowerShell(python -c \"import jupyter; print\\('jupyter ok'\\)\" 2>&1)"
     ]
   }
 }
