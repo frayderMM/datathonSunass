@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Bash(python crear_notebook.py)",
+      "Bash(pip install *)",
+      "Bash(python _gen_supervisado.py)",
+      "Bash(python _gen2.py)",
+      "Bash(python -W ignore -c ' *)",
+      "Bash(python _gen3.py)",
+      "Bash(python _gen4.py)",
+      "Read(//c/Users/mezam/Downloads/**)",
+      "Bash(python _gen_reg.py)"
+    ]
+  }
+}
